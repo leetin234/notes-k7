@@ -1,6 +1,6 @@
 // 앱 파일을 기기에 저장해 두고, 인터넷이 없어도 그대로 연다.
 // 파일을 고쳐 다시 올릴 때는 아래 버전 숫자를 올려야 새 파일이 받아진다.
-const CACHE = "trip-bc8c6ab3e4";
+const CACHE = "trip-d67aa4ab09";
 const FILES = ["./", "index.html", "manifest.webmanifest", "PretendardVariable.woff2",
   "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png", "leaflet.js", "leaflet.css"];
 
